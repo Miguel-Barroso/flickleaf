@@ -3,7 +3,7 @@ export function passageWindow(tokens, index) {
   let start = Math.max(0, index - 200), end = Math.min(tokens.length, start + 600);
   if (end === tokens.length) start = Math.max(0, end - 600);
   // Prefer complete paragraphs when the window edge is outside the current one, but never at
-  // the cost of half the window: a long neighbouring paragraph is shown in part (with …) instead.
+  // the cost of half the window: a long neighboring paragraph is shown in part (with …) instead.
   const fullStart = start, fullEnd = end;
   while (start < index && tokens[start].paragraph !== tokens[index].paragraph && start > 0 && tokens[start - 1].paragraph === tokens[start].paragraph) start++;
   if (start - fullStart > 300) start = fullStart;

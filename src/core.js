@@ -7,7 +7,7 @@ const SCROLL_MODES = {
   freewheel: { gain: 6, coastMs: 6000, stopSpeed: 20, brake: 1.5 },
 };
 // Reversing moving text keeps the current word in view briefly so the eye can
-// re-anchor. Reversed input is held, not discarded, and lands afterwards.
+// re-anchor. Reversed input is held, not discarded, and lands afterward.
 export const REVERSAL_GRACE_MS = 300;
 // Hands-off playback gives a heading time to be read. When the hand moves the
 // text, a heading passes like a sentence ending instead of stalling the input.
