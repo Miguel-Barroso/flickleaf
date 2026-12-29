@@ -21,7 +21,7 @@ test('paragraph windows stay bounded and include the exact current token', () =>
     for(let index=0;index<tokens.length;index+=17){const {start,end}=passageWindow(tokens,index);assert.ok(start<=index && end>index);assert.ok(end-start<=600);assert.ok(start>=0 && end<=tokens.length);}
   }
 });
-test('paragraph windows end on paragraph edges, but show a long neighbour in part rather than drop it', () => {
+test('paragraph windows end on paragraph edges, but show a long neighbor in part rather than drop it', () => {
   const short=tokenize(Array.from({length:200},(_,i)=>({text:`Paragraph ${i} has several words.`})));
   for(let index=0;index<short.length;index+=17){const {start,end}=passageWindow(short,index);
     assert.ok(start===0 || short[start-1].paragraph!==short[start].paragraph,'starts on a paragraph');
